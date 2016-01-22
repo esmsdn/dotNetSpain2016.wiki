@@ -7,4 +7,4 @@ Microsoft va a realizar el mayor evento .NET en España. Está compuesto de 8 tr
 
 Tanto si desarrollas para Web, Cloud, Apps, o Videojuegos como si ya estás avanzando en el mundo IoT, encontrarás sesiones para ti. Además, por primera vez, contaremos con un track en el que presentaremos la arquitectura técnica de algunas de las soluciones implementadas con .NET en el mundo real.
 
-http://aka.ms/dotNetSpain
+Más información: http://aka.ms/dotNetSpain
