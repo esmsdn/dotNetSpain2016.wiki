@@ -1,1 +1,1 @@
-![](http://blogs.microsoft.com/wp-content/uploads/2012/08/8867.Microsoft_5F00_Logo_2D00_for_2D00_screen.jpg)
+![](http://img12.deviantart.net/5423/i/2012/254/5/e/microsoft_logo_by_slyfoxcl-d5ecl8f.png)
