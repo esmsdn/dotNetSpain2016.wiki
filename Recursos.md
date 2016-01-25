@@ -4,4 +4,4 @@ Aquí podrás encontrar todos los recursos (presentaciones, código...) utilizad
 ### Sesión1
 Nombre. Ponente.
 
-> [Presentación]() / [Código]() / [Video]() / [Encuesta]()
+> [Presentación]() / [Código]() / [Video]()
