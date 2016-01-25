@@ -1,0 +1,1 @@
+¿Que te han parecido las sesiones? Puntualas para poder mejorar el evento el próximo año.
