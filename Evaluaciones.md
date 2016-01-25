@@ -117,64 +117,44 @@
 > [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727774&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727774&culture=es-ES)
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727775&culture=es-ES)
 
 ***
 ### Nombre track7
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727748&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727776&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727777&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727778&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727779&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727780&culture=es-ES)
 
 ***
 ### Nombre track8
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727749&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727781&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727782&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727783&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727784&culture=es-ES)
 
 **Nombre sesión**. Nombre ponente
-> [Evaluación]()
-
-***
-### Nombre track
-**Nombre sesión**. Nombre ponente
-> [Evaluación]()
-
-**Nombre sesión**. Nombre ponente
-> [Evaluación]()
-
-**Nombre sesión**. Nombre ponente
-> [Evaluación]()
-
-**Nombre sesión**. Nombre ponente
-> [Evaluación]()
-
-**Nombre sesión**. Nombre ponente
-> [Evaluación]()
-
-**Nombre sesión**. Nombre ponente
-> [Evaluación]()
+> [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727785&culture=es-ES)
