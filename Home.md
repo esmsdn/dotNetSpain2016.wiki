@@ -11,4 +11,4 @@ Tanto si desarrollas para Web, Cloud, Apps, o Videojuegos como si ya estás avan
 
 Más información: http://aka.ms/dotNetSpain
 
-Videos: https://channel9.msdn.com/Events/Microsoft-Spain-Events/dotNet-Spain-Conference-2016
+Videos: http://aka.ms/dotnetspainstreaming
