@@ -15,4 +15,3 @@
 
 **Nombre sesión**. Nombre ponente
 > [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727760&culture=es-ES)
-
