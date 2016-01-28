@@ -11,4 +11,4 @@ Tanto si desarrollas para Web, Cloud, Apps, o Videojuegos como si ya estás avan
 
 Más información: http://aka.ms/dotNetSpain
 
-Videos: http://aka.ms/dotnetspainstreaming
+Streaming y videos: http://aka.ms/dotnetspainstreaming
