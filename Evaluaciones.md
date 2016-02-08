@@ -16,10 +16,10 @@
 > [Evaluaciones](https://github.com/esmsdn/dotNetSpain2016/wiki/Evaluaciones-Cloud)
 
 ## Data
-> [Evaluaciones](https://github.com/esmsdn/dotNetSpain2016/wiki/Evaluaciones-Cloud)
+> [Evaluaciones](https://github.com/esmsdn/dotNetSpain2016/wiki/Evaluaciones-Data)
 
 ## FW
-> [Evaluaciones](https://github.com/esmsdn/dotNetSpain2016/wiki/Evaluaciones-Cloud)
+> [Evaluaciones](https://github.com/esmsdn/dotNetSpain2016/wiki/Evaluaciones-FW)
 
 ## IoT
 > [Evaluaciones](https://github.com/esmsdn/dotNetSpain2016/wiki/Evaluaciones-IoT)
