@@ -1,7 +1,7 @@
-**Power BI para desarrolladores **. Mario Cortés 
+**Power BI para desarrolladores**. Mario Cortés 
 > [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727747&culture=es-ES)
 
-**Monitorizando espacios mediante IoT y Azure **. Manu Delgado
+**Monitorizando espacios mediante IoT y Azure**. Manu Delgado
 > [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727771&culture=es-ES)
 
 **Entity Framework Core 1.0**. Unai Zorrilla
