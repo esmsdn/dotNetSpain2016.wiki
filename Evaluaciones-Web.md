@@ -4,7 +4,7 @@
 **Autenticación y autorización en ASP.NET Core 1.0**. Hugo Biarge
 > [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727738&culture=es-ES)
 
-**NET Core 1.0 y ASP.NET Core 1.0**. Luis Ruiz Pavon
+**“Hola!” .NET Core 1.0**. Luis Ruiz Pavon
 > [Evaluación](https://msevents.microsoft.com/cui/WelcomePage.aspx?EventID=1032727739&culture=es-ES)
 
 **ASP.NET5 Deep Dive**. Eduard Tomas
