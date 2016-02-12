@@ -1,25 +1,25 @@
 ¿Quieres los recursos de utilizados en las sesiones? Aquí podrás encontrar las presentaciones, código y demás materiales utilizados en dotNet Conference Spain 2016.
 
-## Nombre track1
-> [Recursos]()
+## Web
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-Web)
 
-## Nombre track2
-> [Recursos]()
+## Tools/DevOps
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-Tools-DevOps)
 
-## Nombre track3
-> [Recursos]()
+## Cross-Plat
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-Cross-Plat)
 
-## Nombre track4
-> [Recursos]()
+## Apps
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-Apps)
 
-## Nombre track5
-> [Recursos]()
+## Cloud
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-Cloud)
 
-## Nombre track6
-> [Recursos]()
+## Data
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-Data)
 
-## Nombre track7
-> [Recursos]()
+## FW
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-FW)
 
-## Nombre track8
-> [Recursos]()
+## IoT
+> [Recursos](https://github.com/esmsdn/dotNetSpain2016/wiki/Recursos-IoT)
