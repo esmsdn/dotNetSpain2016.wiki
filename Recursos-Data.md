@@ -5,10 +5,10 @@
 > [Vacio]()
 
 **Entity Framework Core 1.0**. Unai Zorrilla
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T6%20Data/S3)
 
 **Como hacer tuning a capas de acceso a datos en .NET**. Enrique Catalá
 > [Vacio]()
 
 **Mejores Prácticas de conectividad, Seguridad y uso de CLR en SQL Server: Lecciones Aprendidas desde las trinchera**. Pablo Gavela Lopez / José Manuel Jurado Diaz
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T6%20Data/S5)
