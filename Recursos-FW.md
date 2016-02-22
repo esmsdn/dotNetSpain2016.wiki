@@ -5,10 +5,10 @@
 > [Vacio]()
 
 **Async best practices**. Lluís Franco 
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T7%20FW/S3)
 
 **Web funcional con F#**. Alex Casquete
 > [Vacio]()
 
 **Rx, la joya oculta de NET**. Edin Kapic
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T7%20FW/S5)
