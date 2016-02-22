@@ -11,4 +11,4 @@
 > [Vacio]()
 
 **3 claves para escalar en Azure - lecciones aprendidas construyendo Plastic Cloud**. Pablo Santos Luaces
-> [Vacio]()
+> [Presentación]https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T5%20Cloud/S5()
