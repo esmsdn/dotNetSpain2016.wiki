@@ -11,4 +11,4 @@
 > [Vacio]()
 
 **Wearables con C# y .NET: Microsoft Band 2, Apple Watch y Google Wear**. Josue Yeray Julian Ferreiro
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T8%20IoT/S5)
