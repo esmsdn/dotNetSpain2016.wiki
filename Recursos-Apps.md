@@ -2,13 +2,13 @@
 > [Vacio]()
 
 **Deep dive into background tasks in the Universal Windows Platform**. Matteo Pagani
-> [Vacio]()
+> [Presentación y materiales](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T4%20Apps/S2)
 
 **Who is Who, Cortana?**. Marc Rubiño
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T4%20Apps/S3)
 
 **Adaptando controles a Continuum**. Jon Burguera / Alberto Guerra
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T4%20Apps/S4)
 
 **Microsoft Windows App Studio: Apps para Windows 10**. Martin Vega
 > [Vacio]()
