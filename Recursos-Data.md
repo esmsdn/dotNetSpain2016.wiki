@@ -2,7 +2,7 @@
 > [Vacio]()
 
 **Monitorizando espacios mediante IoT y Azure**. Manu Delgado
-> [Vacio]()
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T6%20Data/S2)
 
 **Entity Framework Core 1.0**. Unai Zorrilla
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T6%20Data/S3)
