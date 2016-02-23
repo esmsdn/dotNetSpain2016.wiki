@@ -5,10 +5,10 @@
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T5%20Cloud/S2)
 
 **De 0 a Azure en 75 minutos**. Quique Martínez
-> Vacio
+> Vacío
 
 **El arte del logging en el Cloud**. Luis Guerrero
-> Vacio
+> Vacío
 
 **3 claves para escalar en Azure - lecciones aprendidas construyendo Plastic Cloud**. Pablo Santos Luaces
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T5%20Cloud/S5)
