@@ -1,5 +1,5 @@
 **Cuidando la visibilidad en nuestras arquitecturas**. Rodrigo Corral
-> [Vacio]()
+> Vacío
 
 **“Hola!” ASP .NET Core MVC**. Unai Zorrilla Castro
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T2%20ToolsDevOps/S2)
