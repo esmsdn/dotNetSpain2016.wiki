@@ -1,11 +1,11 @@
 **Some dirty, quick and well-known tricks to hack your bad .NET WebApps**. Chema Alonso
-> [Vacio]()
+> Vacío
 
 **Autenticación y autorización en ASP.NET Core 1.0**. Hugo Biarge
 > [Presentación y materiales](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T1%20Web/S2)
 
 **NET Core 1.0 y ASP.NET Core 1.0**. Luis Ruiz Pavon
-> [Vacio]()
+> Vacío
 
 **ASP.NET5 Deep Dive**. Eduard Tomas
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T1%20Web/S4)
