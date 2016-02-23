@@ -1,5 +1,5 @@
 **Power BI para desarrolladores**. Mario Cortés 
-> Vacio
+> Vacío
 
 **Monitorizando espacios mediante IoT y Azure**. Manu Delgado
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T6%20Data/S2)
