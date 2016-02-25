@@ -8,7 +8,7 @@
 > Vacío
 
 **El arte del logging en el Cloud**. Luis Guerrero
-> Vacío
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T5%20Cloud/S4)
 
 **3 claves para escalar en Azure - lecciones aprendidas construyendo Plastic Cloud**. Pablo Santos Luaces
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T5%20Cloud/S5)
