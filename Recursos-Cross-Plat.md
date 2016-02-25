@@ -11,4 +11,4 @@
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T3%20Cross-Plat/S4) y [materiales](https://github.com/gk-8/Beacon-Insights )
 
 **Aumentando la productividad en el desarrollo Xamarin**.  Javier Suárez Ruiz
-> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T3%20Cross-Plat/S5) y [materiales](http://1drv.ms/1Qwl33U)
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T3%20Cross-Plat/S5) y [materiales](https://github.com/jsuarezruiz/Events/tree/master/DotNetSpain2016)
