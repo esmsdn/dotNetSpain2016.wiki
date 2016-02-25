@@ -5,7 +5,7 @@
 > [Presentación y materiales](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T1%20Web/S2)
 
 **NET Core 1.0 y ASP.NET Core 1.0**. Luis Ruiz Pavon
-> Vacío
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T1%20Web/S3)
 
 **ASP.NET5 Deep Dive**. Eduard Tomas
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T1%20Web/S4)
