@@ -8,7 +8,7 @@
 > [Presentación y materiales](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T3%20Cross-Plat/S3)
 
 **Hasta el beacon, todo es bluetooth**. Gorka Madariaga
-> Vacío
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T3%20Cross-Plat/S4) y [materiales](https://github.com/gk-8/Beacon-Insights )
 
 **Aumentando la productividad en el desarrollo Xamarin**.  Javier Suárez Ruiz
-> Vacío
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T3%20Cross-Plat/S5)
