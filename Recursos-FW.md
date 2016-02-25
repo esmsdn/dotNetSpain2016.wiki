@@ -1,5 +1,5 @@
 **Pero… C# no es un lenguaje de programación funcional, ¿verdad?**. Alejandro Campos
-> Vacío
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T7%20FW/S1) y materiales(https://github.com/alejacma/dotNetSpain2016)
 
 **Roslyn: Hello from the other compiler…**. Fernando Escolar / Juan Bacardit Barrer
 > Vacío
