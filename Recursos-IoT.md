@@ -2,7 +2,7 @@
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T8%20IoT/S1)
 
 **Tips and Tricks para el desarrollo de soluciones IoT en .Net**. Juan Manuel Servera
-> Vacío
+> [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T8%20IoT/S2)
 
 **Modernizando las fábricas con Azure IoT hacia el concepto de Factorías 4.0**. Alberto Diaz Martin
 > [Presentación](https://github.com/esmsdn/dotNetSpain2016/tree/master/Recursos/T8%20IoT/S3)
